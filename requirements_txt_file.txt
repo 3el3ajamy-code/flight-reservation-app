@@ -1,0 +1,15 @@
+# Flight Reservation Desktop App Requirements
+# No external dependencies required - uses built-in Python libraries only
+
+# Built-in libraries used:
+# - tkinter (GUI framework)
+# - sqlite3 (database)
+# - datetime (date handling)
+# - re (regular expressions)
+# - os (operating system interface)
+
+# For creating executable with PyInstaller (optional):
+# pip install pyinstaller
+
+# To install PyInstaller for .exe creation:
+pyinstaller==5.10.1
